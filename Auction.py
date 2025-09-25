@@ -17,3 +17,4 @@ while Bid == "y":
     else:
         print("Your bid did not meet the required minimum")
         
+        
